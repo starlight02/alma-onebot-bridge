@@ -19,7 +19,7 @@ tracing = "0.1.44"
 tracing-appender = "0.2.5"
 velopack = "1.2.0"
 windows-reactor = { git = "https://github.com/microsoft/windows-rs", package = "windows-reactor" }
-windows-sys = { version = "0.61.2", features = [
+windows-sys = { version = "0.101.0", features = [
     "Win32_Foundation",
     "Win32_Globalization",
     "Win32_Graphics_Gdi",
